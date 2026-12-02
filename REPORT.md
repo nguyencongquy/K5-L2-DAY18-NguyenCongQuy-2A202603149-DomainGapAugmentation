@@ -1,5 +1,6 @@
 # Báo cáo Day 18
 
+Họ và tên: Nguyễn Công Quý
 Mã số: 2A202603149
 Link fork GitHub: https://github.com/nguyencongquy/K5-L2-DAY18-NguyenCongQuy-2A202603149-DomainGapAugmentation
 Nơi train và thiết bị (CPU/GPU): Google Colab, NVIDIA T4
