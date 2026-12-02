@@ -1,0 +1,10 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giảm xuống 100 ảnh mô phỏng để đo ảnh hưởng của lượng dữ liệu trộn.",
+  "synth": {
+    "count": 100
+  }
+}

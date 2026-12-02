@@ -1,0 +1,13 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Thử lật ngang với cùng 100 ảnh mô phỏng để đo ảnh hưởng lên AP50 thật.",
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  }
+}
